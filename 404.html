@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <a class="skip-link" href="#main-content">Skip to Main Content</a>
+      <img src="images/UMSI_signature_vertical_informal_solidblue.jpg" alt="UMSI Logo">
+      <nav>
+          <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="resume.html">Resumes</a></li>
+              <li><a href="networking_connections.html">Networking & Connections</a></li>
+              <li><a href="interviews.html">Interviews</a></li>
+          </ul>
+      </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="error-page">
+      <h1>404</h1>
+      <h2>Page Not Found</h2>
+      <p>Sorry, the page you are looking for does not exist or has been moved.</p>
+      <p><a href="index.html" class="error-link">Back to Home</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>University of Michigan School of Information | <a href="https://umich.instructure.com/courses/137916">UMSI Career Development Office</a></p>
+    <p>Email: <a href="mailto:umsi.career@umich.edu">umsi.career@umich.edu</a> | Phone: <a href="tel:7347641817">(734) 764-1817</a></p>
+    <p><a href="https://www.linkedin.com/groups/146487/" target="_blank">UMSI on LinkedIn</a></p>
+    <p>&copy; <span id="current-year"></span> University of Michigan</p>
+    <script>document.getElementById("current-year").textContent = new Date().getFullYear();</script>
+  </footer>
+
+</body>
+</html>
